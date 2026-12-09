@@ -1,0 +1,10 @@
+# Public distribution repo — block source code & local secrets from ever being committed
+*.py
+*.pyc
+__pycache__/
+*.key
+*.pem
+*.env
+cloudflare/
+publish_repo.bat
+forge/
