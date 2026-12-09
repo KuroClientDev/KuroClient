@@ -66,7 +66,7 @@
 1. Download the latest release from **[Releases](https://github.com/KuroClientDev/KuroClient/releases/latest)**.
 2. Close **ROB RUN** completely before applying changes.
 3. Launch **Kuro Client** *(checks for signed updates automatically)*.
-4. *(Optional)* Click **`FREE · Activate Key`** in the bottom-left sidebar and enter your cloud key from our Discord.
+4. *(Optional)* Click **`FREE · Activate Key`** in the bottom-left sidebar and enter your key from our Discord.
 5. Select your finishes, skybox, crosshair, and display ratio → click **Apply Changes** → **Launch ROB RUN**.
 
 ---
